@@ -27,7 +27,7 @@ const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack }) => {
         </p>
         <h3>Third-Party Services</h3>
         <p>
-            This application is powered by the Google Gemini API. Your conversations are subject to Google's Privacy Policy. We do not share your data with any other third parties.
+            We do not share your data with any other third parties.
         </p>
         <h3>Changes to This Policy</h3>
         <p>
