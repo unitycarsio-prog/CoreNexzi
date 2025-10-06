@@ -38,7 +38,9 @@ const App: React.FC = () => {
     setIsLoading(true);
 
     try {
-      const history: Content[] = messages.map(msg => ({
+      const history: Content[] = messages
+        .filter((msg, index) => !(index === 0 && msg.role === 'model'))
+        .map(msg => ({
           role: msg.role,
           parts: [{ text: msg.text }]
       }));
